@@ -1,7 +1,7 @@
 #!/bin/bash
 
 if [ -z "$SSH_PASSWORD" ]; then
-    SSH_PASSWORD="redz"
+    SSH_PASSWORD="Zerozx"
 fi
 
 echo "redz:$SSH_PASSWORD" | chpasswd
